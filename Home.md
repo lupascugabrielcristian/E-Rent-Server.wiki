@@ -5,6 +5,7 @@ At the time the git repo was made I have these versions:
 NPM 6.1.0  
 NODE 8.10.0  
 tsc 2.7.2 (sudo npm install typescript-compiler)
+mongo
 
 ### Installation
 Clone repository  
